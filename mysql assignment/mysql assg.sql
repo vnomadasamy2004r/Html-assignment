@@ -28,11 +28,11 @@ create table employee(
     city varchar(50)
 );
 insert into Employee (empid, empname, salary, department, city)values
-(1, 'Arun', 25000, "IT", "Chennai"),
-(2, 'Priya', 35000, "HR", "Coimbatore"),
-(3, 'Kavin', 40000, "IT", "Bangalore"),
-(4, 'Divya', 28000, "Finance", "Chennai"),
-(5, 'Rahul', 45000, "Sales", "Madurai");
+(1, "Arun", 25000, "IT", "Chennai"),
+(2, "Priya", 35000, "HR", "Coimbatore"),
+(3, "Kavin", 40000, "IT", "Bangalore"),
+(4, "Divya", 28000, "Finance", "Chennai"),
+(5, "Rahul", 45000, "Sales", "Madurai");
 select * from employee;
 update employee set salary=40000 where id=2;
 delete from employee where city="chennai";

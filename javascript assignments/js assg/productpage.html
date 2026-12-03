@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product management</title>
+    <script src="script3.js" defer ></script>
+  <style>
+  .product {  
+    padding: 8px;
+     border: 1px solid gray; 
+     margin: 4px 0; 
+     cursor: pointer; }
+  .selected { 
+    background: lightblue; }
+</style>
+
+</head>
+<body>
+
+<h2>Product Management System</h2>
+
+<div id="productContainer">
+  <p class="product">Laptop</p>
+  <p class="product">Phone</p>
+  <p class="product">Headphones</p>
+</div>
+
+<br>
+<input type="text" id="productName" placeholder="Enter product name">
+<button onclick="addProduct()">Add to end</button>
+<button onclick="addFirst()">Add to start</button>
+
+<h3 id="result"></h3>
+
+</body>
+</html>
